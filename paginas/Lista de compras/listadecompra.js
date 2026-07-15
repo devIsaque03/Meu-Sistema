@@ -13,16 +13,16 @@ renderizar(); //Chama a função "renderizar"
 
 function adicionarItem(){
 
-    if(nome.value.trim() === ""){
-        alert("Digite o nome do produto.");
-        return;
+    if(nome.value.trim() === ""){ // Verifica se o campo "nome" está vazio. trim() remove espaços no começo e no final.
+        alert("Digite o nome do produto."); // Mostra uma mensagem para o usuário.
+        return; // Para a execução da função aqui.
     }
 
-    const item = {
+    const item = { // Cria um novo objeto que representa um item da lista.
 
-        id: Date.now(),
+        id: Date.now(), // Cria um ID único usando a data e hora atual em milissegundos.
 
-        nome: nome.value,
+        nome: nome.value, // Pega o texto digitado no campo "nome".
 
         quantidade: quantidade.value,
 
@@ -30,11 +30,11 @@ function adicionarItem(){
 
         categoria: categoria.value,
 
-        comprado: false
+        comprado: false // Todo item começa como "não comprado".
 
     };
 
-    lista.push(item);
+    lista.push(item); // Adiciona o novo objeto dentro da lista de compras. push() significa: "Coloque esse item no final da lista."
 
     salvar();
 
@@ -68,8 +68,17 @@ function renderizar(){
 
             <div class="acoes">
 
+                <div class="money">
+                    <input
+                        type="number"
+                        id="valor-${item.id}"
+                        class="valor"
+                        placeholder="Valor"
+                        value="">
+                </div>
+
                 <button onclick="alternar(${item.id})">
-                    ✔
+                    💰  
                 </button>
 
                 <button onclick="excluir(${item.id})">
@@ -88,9 +97,9 @@ function renderizar(){
 
 function alternar(id){
 
-    const item = lista.find(produto => produto.id === id);
+    const item = lista.find(produto => produto.id === id); // Procura na lista o produto que possui o ID recebido pela função.
 
-    item.comprado = !item.comprado;
+    item.comprado = !item.comprado; // Inverte o valor de "comprado": se era false vira true, se era true vira false.
 
     salvar();
 
@@ -100,7 +109,7 @@ function alternar(id){
 
 function excluir(id){
 
-    lista = lista.filter(produto => produto.id !== id);
+    lista = lista.filter(produto => produto.id !== id); // Cria uma nova lista sem o produto que possui o ID recebido.
 
     salvar();
 
@@ -110,9 +119,9 @@ function excluir(id){
 
 function salvar(){
 
-    localStorage.setItem(
-        "listaCompras",
-        JSON.stringify(lista)
+    localStorage.setItem( // Salva um dado no localStorage (memória permanente do navegador).
+        "listaCompras", // Nome que será usado para identificar a lista salva.
+        JSON.stringify(lista) // Converte a lista em texto antes de salvá-la.
     );
 
 }

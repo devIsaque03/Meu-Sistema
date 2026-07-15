@@ -1,0 +1,16 @@
+- Vir itens direto do estoque... sem tirar a opção de adicionar
+
+
+- Na hora de comprar, poder colocar o preço neles
+- Ao ínves de "comprei esse item", mudar pra "peguei esse item"... no final ter um botão "pagar" que mostra "como se pagou ?" aí envia tudo direto pro financeiro
+- Deixar mais bonito
+- Alguns conteiner serem janelas flutuantes que aparecem quando clica em um botão
+- Poder imprimir
+- Botão "enviar ao financeiro" (false / true)
+
+- Após comprar os itens vão direto pro estoque
+
+
+
+PRÓXIMA ETAPA   
+----- Depois que terminar por aqui, ir pro "Estoque de casa"
