@@ -1,0 +1,64 @@
+/* -------------------------------Formulário*/
+.formulario{
+    display:grid;
+    grid-template-columns:1fr 1fr 2fr;
+    gap:15px;
+}
+
+#nome,
+.buttonadd{
+    grid-column:span 3;
+}
+
+/* -------------------------------Inputs e selects*/
+.formulario input,
+.formulario select{ 
+    width: 100%; 
+    padding: 12px 15px; 
+    font-size: 15px; 
+    border: 1px solid #dcdcdc; 
+    border-radius: 10px; 
+    background: #fafafa; 
+    color: #333; 
+    outline: none; 
+    transition: .25s; 
+} 
+
+.formulario input:focus, 
+.formulario select:focus{ 
+    border-color: #4f46e5; 
+    background: #fff; 
+    box-shadow: 0 0 0 4px rgba(79, 70, 229, .15); 
+}
+
+.formulario input:hover,
+.formulario select:hover{
+    border-color:#b8b8b8;
+}
+
+/* -------------------------------Botão adicionar*/
+.buttonadd{
+    margin-top:8px;
+    padding:14px;
+    border:none;
+    border-radius:12px;
+    background:linear-gradient(
+        135deg,
+        #6366f1,
+        #4338ca
+    );
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.25s;
+}
+
+.buttonadd:hover{
+    transform:translateY(-2px);
+    box-shadow:0 15px 30px rgba(79,70,229,.3);
+}
+
+.buttonadd:active{
+    transform:scale(.98);
+}

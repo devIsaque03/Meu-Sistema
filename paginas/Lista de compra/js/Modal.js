@@ -1,4 +1,4 @@
-const modal = document.getElementById("modal");
+import { modal } from "./const.js";
 
 document.getElementById("abrir").onclick = () => {
     modal.classList.add("ativo");

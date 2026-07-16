@@ -5,7 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lista de Compras</title>
 
-    <link rel="stylesheet" href="teste.css">
+    <link rel="stylesheet" href="./css/Formularioadd.css">
+    <link rel="stylesheet" href="./css/Janelaadd.css">
+    <link rel="stylesheet" href="./css/Modal.css">
+    <link rel="stylesheet" href="./css/Pagina.css">
+    <link rel="stylesheet" href="./css/Lista.css">
     
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,10 +17,20 @@
 
 </head>
 <body>
-    <button id="abrir">Adicionar Produto</button>
+    <header class="topo">
 
-    <!-- ------------------------------------------------------Janela flutuante -->
+        <h1>🛒 Lista de Compras</h1>
+        
+        <button id="abrir">
+            Adicionar Produto
+        </button>
+
+    </header>
+    
+
+    <!-- ------------------------------------------------------Modal -->
     <div id="modal" class="modal">
+        <!-- --------------------------------------------------Janela flutuante -->
         <div class="janela">
             <button id="fechar">✕</button>
             <h2>Adicionar Produto</h2>
@@ -59,8 +73,15 @@
         </div>
     </div>
 
-
+    <!-- --------------------------------------------------------Lista -->
+    <div id="lista"></div>
     
-    <script src="teste.js"></script>
+    <script type="module" src="./js/Modal.js"></script>
+    <script type="module" src="./js/const.js"></script>
+    <script type="module" src="./js/render.js"></script>
+    <script type="module" src="./js/clearform.js"></script>
+    <script type="module" src="./js/save.js"></script>
+    <script type="module" src="./js/add.js"></script>
+    <script type="module" src="./js/editform.js"></script>
 </body>
 </html>

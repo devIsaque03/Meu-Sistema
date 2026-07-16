@@ -1,0 +1,57 @@
+/* -------------------------------Página */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Inter, sans-serif;
+    background: linear-gradient(135deg,#eef2ff,#dbeafe);
+    min-height:100vh;
+    margin:0;
+}
+
+/* -------------------------------Botão abrir*/
+#abrir{
+    border:none;
+    background:#4f46e5;
+    color:white;
+    padding:14px 28px;
+    font-size:16px;
+    font-weight:600;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.25s;
+    box-shadow:0 12px 25px rgba(79,70,229,.25);
+}
+
+#abrir:hover{
+    transform:translateY(-3px);
+    background:#4338ca;
+}
+
+/* -------------------------------Cabeçalho da lista*/
+.topo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    width: 90%;
+    margin: 30px auto;
+}
+
+.topo h1{
+    grid-column: 2;
+    text-align: center;
+}
+
+#abrir{
+    grid-column: 3;
+    justify-self: end;
+}
+
+/* -------------------------------Lista*/
+#lista {
+    grid-column: 2;
+    text-align: center; 
+}
