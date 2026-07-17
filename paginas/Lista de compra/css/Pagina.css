@@ -1,18 +1,19 @@
-/* -------------------------------Página */
+/* ------------------------------- Página */ /* Remove margens e define um padrão para todos os elementos */
 *{
     margin:0;
     padding:0;
     box-sizing:border-box;
 }
 
+/* Estilo geral da página */
 body{
     font-family: Inter, sans-serif;
-    background: linear-gradient(135deg,#eef2ff,#dbeafe);
-    min-height:100vh;
+    background: linear-gradient(135deg,#a9bdff,#e1edfd); /* Fundo com degradê */
+    min-height:100vh; /* Faz a página ocupar toda a altura da tela */
     margin:0;
 }
 
-/* -------------------------------Botão abrir*/
+/* ------------------------------- Botão "Adicionar Produto" */
 #abrir{
     border:none;
     background:#4f46e5;
@@ -23,35 +24,40 @@ body{
     border-radius:12px;
     cursor:pointer;
     transition:.25s;
-    box-shadow:0 12px 25px rgba(79,70,229,.25);
+    box-shadow:0 12px 25px rgba(79,70,229,.25); /* Sombra para destacar o botão */
 }
 
+/* Animação ao passar o mouse */
 #abrir:hover{
     transform:translateY(-3px);
     background:#4338ca;
 }
 
-/* -------------------------------Cabeçalho da lista*/
+/* ------------------------------- Cabeçalho */
+
 .topo{
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    align-items: center;
-    width: 90%;
-    margin: 30px auto;
+    display:grid;
+    grid-template-columns:1fr 1fr 1fr; /* Divide o cabeçalho em 3 partes iguais */
+    align-items:center; /* Alinha os elementos na mesma altura */
+    width:90%;
+    margin:30px auto; /* Centraliza o cabeçalho na página */
 }
 
-.topo h1{
-    grid-column: 2;
-    text-align: center;
+/* Área onde fica o título */
+.topo .conteinerLista{
+    grid-column:2; /* Coloca o título na coluna do meio */
+    text-align:center; /* Centraliza o texto */
 }
 
+/* Posiciona o botão na última coluna */
 #abrir{
-    grid-column: 3;
-    justify-self: end;
+    grid-column:3;
+    justify-self:end; /* Encosta o botão na direita */
+    align-self:start; /* Alinha o botão na parte de cima */
 }
 
-/* -------------------------------Lista*/
-#lista {
-    grid-column: 2;
-    text-align: center; 
+/* ------------------------------- Lista */ /* Centraliza a lista abaixo do cabeçalho */
+#lista{
+    grid-column:2;
+    text-align:center;
 }

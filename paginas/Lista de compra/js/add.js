@@ -4,6 +4,8 @@ import { salvar } from "./save.js";
 import { limparFormulario } from "./clearform.js";
 import { renderizar } from "./render.js";
 
+renderizar();
+
 btnAdicionar.addEventListener("click", adicionarItem); //addEventListener significa "Fique observando um acontecimento."
 
 function adicionarItem(){

@@ -1,54 +1,53 @@
-/* -------------------------------Janela*/
+/* ------------------------------- Janela */ /* Caixa principal do modal */
 .janela{
-    position:relative;
-    width:430px;
+    position:relative; /* Permite posicionar o botão de fechar dentro dela */
+    /* Define o tamanho da janela */
+    width:430px; 
     max-width:90%;
-    padding:35px;
-    border-radius:20px;
-    background:rgba(255,255,255,.9);
-    backdrop-filter:blur(15px);
-
-    box-shadow:
-
+    padding:35px; /* Espaço interno */
+    border-radius:20px; /* Arredonda os cantos */
+    background:rgba(255,255,255,.9); /* Fundo branco com leve transparência */
+    backdrop-filter:blur(15px); /* Desfoca o fundo atrás da janela */
+    box-shadow: /* Cria uma sombra para destacar a janela */
         0 25px 60px rgba(0,0,0,.18),
-
         0 5px 20px rgba(0,0,0,.08);
 
-    transform:translateY(-30px) scale(.97);
-
-    transition:.3s;
+    
+    transform:translateY(-30px) scale(.97); /* Começa um pouco acima e menor */
+    transition:.3s; /* Suaviza as animações */
 }
 
-/* -------------------------------Animação*/
+/* ------------------------------- Animação */ /* Faz a janela voltar ao tamanho e posição normal ao abrir */
 .modal.ativo .janela{
     transform:translateY(0) scale(1);
 }
 
-/* -------------------------------Botão fechar*/
+/* ------------------------------- Botão Fechar */ /* Botão "X" no canto da janela */
 #fechar{
-    position:absolute;
+    position:absolute; /* Posiciona o botão dentro da janela */
     top:15px;
     right:15px;
     width:35px;
     height:35px;
     border:none;
-    border-radius:50%;
+    border-radius:50%; /* Deixa o botão redondo */
     background:#f3f4f6;
     color:#555;
     cursor:pointer;
     transition:.2s;
 }
 
+/* Efeito ao passar o mouse */
 #fechar:hover{
     background:#ef4444;
     color:white;
-    transform:rotate(90deg);
+    transform:rotate(90deg); /* Gira o ícone */
 }
 
-/* -------------------------------Título da Janela*/
+/* ------------------------------- Título da Janela */ /* Estilo do título */
 .janela h2{
     margin-bottom:25px;
-    text-align:center;
+    text-align:center; /* Centraliza o texto */
     font-size:24px;
     color:#222;
 }

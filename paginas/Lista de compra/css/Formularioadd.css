@@ -1,48 +1,57 @@
-/* -------------------------------Formulário*/
+/* ------------------------------- Formulário */ /* Organiza os campos usando Grid */
 .formulario{
     display:grid;
-    grid-template-columns:1fr 1fr 2fr;
-    gap:15px;
+    grid-template-columns:1fr 1fr 2fr; /* Divide o formulário em 3 colunas */
+    gap:15px; /* Espaço entre os campos */
 }
 
+/* Nome e botão ocupam toda a largura */
 #nome,
 .buttonadd{
     grid-column:span 3;
 }
 
-/* -------------------------------Inputs e selects*/
-.formulario input,
-.formulario select{ 
-    width: 100%; 
-    padding: 12px 15px; 
-    font-size: 15px; 
-    border: 1px solid #dcdcdc; 
-    border-radius: 10px; 
-    background: #fafafa; 
-    color: #333; 
-    outline: none; 
-    transition: .25s; 
-} 
+/* ------------------------------- Inputs e Selects */
 
-.formulario input:focus, 
-.formulario select:focus{ 
-    border-color: #4f46e5; 
-    background: #fff; 
-    box-shadow: 0 0 0 4px rgba(79, 70, 229, .15); 
+/* Estilo padrão dos campos */
+.formulario input,
+.formulario select{
+    width:100%;
+    padding:12px 15px;
+    font-size:15px;
+    border:1px solid #dcdcdc;
+    border-radius:10px;
+    background:#fafafa;
+    color:#333;
+    outline:none; /* Remove a borda padrão do navegador */
+    transition:.25s;
 }
 
+/* Destaca o campo selecionado */
+.formulario input:focus,
+.formulario select:focus{
+
+    border-color:#4f46e5;
+
+    background:#fff;
+
+    box-shadow:0 0 0 4px rgba(79,70,229,.15);
+
+}
+
+/* Muda levemente a borda ao passar o mouse */
 .formulario input:hover,
 .formulario select:hover{
     border-color:#b8b8b8;
 }
 
-/* -------------------------------Botão adicionar*/
+/* ------------------------------- Botão Adicionar */ /* Estilo principal do botão */
 .buttonadd{
     margin-top:8px;
     padding:14px;
     border:none;
     border-radius:12px;
-    background:linear-gradient(
+    background:linear-gradient( * Fundo em degradê */
         135deg,
         #6366f1,
         #4338ca
@@ -54,11 +63,13 @@
     transition:.25s;
 }
 
+/* Animação ao passar o mouse */
 .buttonadd:hover{
     transform:translateY(-2px);
     box-shadow:0 15px 30px rgba(79,70,229,.3);
 }
 
+/* Dá sensação de botão sendo pressionado */
 .buttonadd:active{
     transform:scale(.98);
 }
