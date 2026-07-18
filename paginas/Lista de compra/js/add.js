@@ -8,7 +8,7 @@ renderizar();
 
 btnAdicionar.addEventListener("click", adicionarItem); //addEventListener significa "Fique observando um acontecimento."
 
-function adicionarItem(){
+export function adicionarItem(){
 
     if(nome.value.trim() === ""){ // Verifica se o campo "nome" está vazio. trim() remove espaços no começo e no final.
         alert("Digite o nome do produto."); // Mostra uma mensagem para o usuário.

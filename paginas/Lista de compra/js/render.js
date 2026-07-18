@@ -33,11 +33,11 @@ export function renderizar(){
                         value="">
                 </div>
 
-                <button onclick="alternar(${item.id})">
-                    💰  
+                <button class="alternar" data-id="${item.id}">
+                    💰
                 </button>
 
-                <button onclick="excluir(${item.id})">
+                <button class="excluir" data-id="${item.id}">
                     🗑
                 </button>
 

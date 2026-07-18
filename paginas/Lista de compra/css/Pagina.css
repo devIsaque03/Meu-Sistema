@@ -49,6 +49,24 @@ body{
     text-align:center; /* Centraliza o texto */
 }
 
+h1{
+    margin-bottom:50px;
+}
+
+#edit {
+    display:flex;
+    border:none;
+    background:#faed3d;
+    color:rgb(0, 0, 0);
+    padding:6px 12px;
+    font-size:16px;
+    font-weight:600;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.25s;
+    margin-bottom: 25px;
+    box-shadow:0 12px 25px rgba(79,70,229,.25); /* Sombra para destacar o botão */
+}
 /* Posiciona o botão na última coluna */
 #abrir{
     grid-column:3;
@@ -60,4 +78,20 @@ body{
 #lista{
     grid-column:2;
     text-align:center;
+}
+
+/* ------------------------------- Botão "Concluir compra" */
+#concluir{
+    border:none;
+    background:#4f46e5;
+    color:white;
+    padding:14px 28px;
+    font-size:16px;
+    font-weight:600;
+    border-radius:12px;
+    cursor:pointer;
+    transition:.25s;
+    box-shadow:0 12px 25px rgba(79,70,229,.25); /* Sombra para destacar o botão */
+    display:block; /* Faz o botão ocupar toda a largura disponível */
+    margin:30px auto; /* Centraliza o botão na página */
 }
