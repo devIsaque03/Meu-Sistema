@@ -6,7 +6,8 @@
     <title>Lista de Compras</title>
 
     <link rel="stylesheet" href="./css/Formularioadd.css">
-    <link rel="stylesheet" href="./css/Janelaadd.css">
+    <link rel="stylesheet" href="./css/windowsadd.css">
+    <link rel="stylesheet" href="./css/windowsedit.css">
     <link rel="stylesheet" href="./css/Modal.css">
     <link rel="stylesheet" href="./css/Pagina.css">
     <link rel="stylesheet" href="./css/Lista.css">
@@ -17,63 +18,69 @@
 
 </head>
 <body>
-    <header class="topo">
+    <div id="modalEdit" class="modalEdit"><!-- ------------------------------------------------------Modal da Janela flutuante -->
+        <header class="topo">
 
-        <div class="conteinerLista">   
-            <h1>🛒 Lista de Compras</h1>
-            <button id="edit">Editar Lista</button>
-                <!-- --------------------------------------------------------Lista -->
-            <div id="lista"></div>
-        </div>
+            <div class="conteinerLista">   
+                <h1>🛒 Lista de Compras</h1>
+                <button id="edit" data-modal="windowsEdit">Editar Lista</button>
+                    <!-- --------------------------------------------------------Lista -->
+                <div id="lista"></div>
+            </div>
+            
+            <button id="abrir" data-modal="windowsAdd">
+                Adicionar Produto
+            </button>
+
+        </header>
         
-        <button id="abrir">
-            Adicionar Produto
-        </button>
 
-    </header>
-    
+        <!-- ------------------------------------------------------Modal da Janela flutuante -->
+        <div id="modal" class="modal">
+            <!-- --------------------------------------------------Janela flutuante -->
+            <div id="windowsAdd" class="windowsAdd">
+                <button id="fecharModal" data-modal="windowsAdd">✕</button>
+                <h2>Adicionar Produto</h2>
+                <!-- ----------------------------------------------Formulário da Janela flutuante-->
+                <div class="formulario">
 
-    <!-- ------------------------------------------------------Modal -->
-    <div id="modal" class="modal">
-        <!-- --------------------------------------------------Janela flutuante -->
-        <div class="janela">
-            <button id="fechar">✕</button>
-            <h2>Adicionar Produto</h2>
-            <!-- ----------------------------------------------Formulário da Janela flutuante-->
-            <div class="formulario">
+                    <input
+                        type="text"
+                        id="nome"
+                        placeholder="Nome do produto">
 
-                <input
-                    type="text"
-                    id="nome"
-                    placeholder="Nome do produto">
+                    <input
+                        type="number"
+                        id="quantidade"
+                        placeholder="Quantidade"
+                        min="1"
+                        value="1">
 
-                <input
-                    type="number"
-                    id="quantidade"
-                    placeholder="Quantidade"
-                    min="1"
-                    value="1">
+                    <select id="unidade">
+                        <option>Un</option>
+                        <option>Kg</option>
+                        <option>g</option>
+                        <option>L</option>
+                        <option>ml</option>
+                    </select>
 
-                <select id="unidade">
-                    <option>Un</option>
-                    <option>Kg</option>
-                    <option>g</option>
-                    <option>L</option>
-                    <option>ml</option>
-                </select>
+                    <select id="categoria">
+                        <option>Alimentos</option>
+                        <option>Bebidas</option>
+                        <option>Limpeza</option>
+                        <option>Higiene</option>
+                        <option>Outros</option>
+                    </select>
 
-                <select id="categoria">
-                    <option>Alimentos</option>
-                    <option>Bebidas</option>
-                    <option>Limpeza</option>
-                    <option>Higiene</option>
-                    <option>Outros</option>
-                </select>
+                    <button id="btnAdicionar" class="buttonadd">
+                        Adicionar
+                    </button>
 
-                <button id="btnAdicionar" class="buttonadd">
-                    Adicionar
-                </button>
+                </div>
+            </div>
 
+            <div id="windowsEdit" class="windowsEdit">
+                <button id="fecharEdit" data-modal="windowsEdit">✕</button>
             </div>
         </div>
     </div>
@@ -81,13 +88,13 @@
 
     <button id="concluir">Concluir compra</button>
     
-    
-    <script type="module" src="./js/Modal.js"></script>
+
+
     <script type="module" src="./js/const.js"></script>
+    <script type="module" src="./js/Modals.js"></script>
     <script type="module" src="./js/render.js"></script>
     <script type="module" src="./js/clearform.js"></script>
     <script type="module" src="./js/save.js"></script>
     <script type="module" src="./js/add.js"></script>
-    <script type="module" src="./js/editform.js"></script>
 </body>
 </html>

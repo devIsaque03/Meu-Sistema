@@ -1,0 +1,36 @@
+/* ------------------------------- Janela */ /* Caixa principal do modal */
+.windowsEdit{
+    position:relative; /* Permite posicionar o botão de fechar dentro dela */
+    /* Define o tamanho da janela */
+    width:430px; 
+    max-width:90%;
+    padding:35px; /* Espaço interno */
+    border-radius:20px; /* Arredonda os cantos */
+    background:rgba(255,255,255,.9); /* Fundo branco com leve transparência */
+    backdrop-filter:blur(15px); /* Desfoca o fundo atrás da janela */
+    box-shadow: /* Cria uma sombra para destacar a janela */
+        0 25px 60px rgba(0,0,0,.18),
+        0 5px 20px rgba(0,0,0,.08);
+
+    
+    transform:translateY(-30px) scale(.97); /* Começa um pouco acima e menor */
+    transition:.3s; /* Suaviza as animações */
+
+    /* Começa escondido */
+    opacity:0;
+    visibility:hidden;
+
+    transition:.3s;/* Suaviza a abertura e o fechamento */
+}
+
+.modal.ativo .windowsEdit.ativo{
+    opacity:1;
+    visibility:visible;
+    transform:translateY(0) scale(1);
+}
+
+/* Mostra o modal quando recebe a classe "ativo" */
+.modal.ativo{
+    opacity:1;
+    visibility:visible;
+}
