@@ -14,9 +14,27 @@ export function renderizar(){
 
                 <h3>${item.nome}</h3>
 
-                <p>
-                    ${item.quantidade} ${item.unidade}
-                </p>
+                <div>
+                    <div>
+                        <button class="btn-menos">-</button>
+
+                        <input
+                        type="number"
+                        id="quantidade-${item.id}"
+                        class="QuantidadeLista"
+                        placeholder="Quantidade"
+                        min="1"
+                        value="${item.quantidade}">
+
+                        <button class="btn-mais">+</button>
+                    </div>
+                    
+                    <p>
+                         ${item.unidade}
+                    </p>
+                </div>
+
+                
 
                 <small>${item.categoria}</small>
 
